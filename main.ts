@@ -145,6 +145,7 @@ function プレイヤー初期化 () {
         . . . . . . f f f f f f . . . . 
         . . . . . . . f f f . . . . . . 
         `, SpriteKind.Player)
+    プレイヤー.ay = 100
     tiles.placeOnTile(プレイヤー, tiles.getTileLocation(0, 6))
 }
 controller.left.onEvent(ControllerButtonEvent.Pressed, function () {
